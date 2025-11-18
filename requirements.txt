@@ -2,3 +2,6 @@ langchain_community
 langchain
 langchain_core
 requests
+langchain-ollama
+python-docx
+argparse
